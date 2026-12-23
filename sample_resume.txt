@@ -1,0 +1,12 @@
+PRIYA R. Fictional sample resume used only for testing.
+SUMMARY Computer science student interested in data engineering and applied machine learning.
+EDUCATION B.Tech Computer Science, Example Institute of Technology, 2023 to 2027, CGPA 8.7. Relevant courses include linear algebra, probability, database systems, computer networks and compiler design.
+SKILLS Programming in Python, Go and SQL. Databases include PostgreSQL and Redis. Tools include Docker, Linux and Git.
+EXPERIENCE Summer intern at a logistics startup. Wrote Airflow pipelines that moved delivery records into a warehouse every night. Reduced the nightly job runtime from three hours to forty minutes by partitioning tables. Added data quality checks that alerted the team on Slack when row counts dropped.
+PROJECTS Library chatbot. Built a question answering bot over library rules with sentence embeddings and a vector store. Tested it on fifty hand written questions.
+Crop disease detector. Trained a convolutional neural network in PyTorch on leaf photographs and reached 88 percent validation accuracy. Used image augmentation to handle poor lighting.
+Expense tracker API. Designed REST endpoints with FastAPI, added JWT authentication and wrote unit tests with pytest.
+Traffic forecasting. Compared ARIMA with gradient boosting on hourly road sensor data and measured mean absolute error.
+LEADERSHIP Organised a campus coding contest with two hundred participants and mentored first year students in the programming club.
+AWARDS Second place in a state level robotics competition. Merit scholarship for academic performance.
+LANGUAGES Speaks Tamil, English and basic Japanese.

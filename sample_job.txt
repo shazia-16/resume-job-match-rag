@@ -1,0 +1,7 @@
+Strong programming skills in Python.
+Experience with SQL databases.
+Experience building retrieval augmented generation systems.
+Hands-on deep learning with PyTorch.
+Experience fine-tuning large language models.
+Knowledge of probability and linear algebra.
+Experience deploying services on Kubernetes.
